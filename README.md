@@ -40,3 +40,9 @@ Mapping extraction systems (how they adapt as transparency rises)
 
 
 ---
+
+## Contact
+
+palmerwizard305@gmail.com
+
+It's been a rough road, and a lonely one. I'm looking to meet fellow like-minded people. Open to discussion with any humans, and a bot speaking on their behalf is welcome as well.
