@@ -1,6 +1,6 @@
 # The Wizard
 
-**Sound engineer. Systems thinker. I build language and concepts for seeing in between domains.**
+**Sound engineer. Behavioral researcher at the intersection of human and AI. I build language and concepts for seeing in between domains.**
 
 **The world is a stage, and you're the star.**
 
