@@ -14,7 +14,7 @@
 - Web craft: Cloudflare Workers, shipped products
 - Jungian psychology: archetypes, shadow, individuation as a working taxonomy
 - Systems thinking: the default lens; feedback loops, emergence, cross-scale patterns
-- Metacognition: came online by accident; the watcher as a working instrument
+- Metacognition: came online by accident; self-observation as a working instrument
 - Toroidal topology: circulation and return; the geometry under the cymatics
 - Memetics: how ideas spread, mutate, and interfere across scales — tracking memetic interference patterns and their impact on performer/empath roles, from group chats to civilizations
 
